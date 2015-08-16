@@ -18,6 +18,7 @@ Użytkownik dodaje spożyty napój (np. piwo), zakładamy, że poziom alkoho
 - poziom alkoholu malejący w czasie
 - zapis i odczyt poziomu alkoholu w NSUserDefaults (aktualizacja poziomu odpowiednio do czasu który upłynął) - wykorzystanie Glance
 - wrzucenie aplikacji na GitHub i zaprezentowanie przed grupą
+
 ## Fajnie mieć:
 - przechowywanie danych o płci, wieku i poziomu alkoholu w HealthKit’owych obiektach w aplikacji na Watch’u (HKBiologicalSex, HKQuantityTypeIdentifierBodyMass, HKQuantityTypeIdentifierBloodAlcoholContent)
 - zapisywanie poziomu alkoholu w HealthKit, a nie NSUserDefaults
